@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(npm --prefix client run build)",
+      "Bash(timeout 5 node server/index.js)",
+      "Bash(echo \"---exit $?\")",
+      "Bash(gh auth *)"
+    ]
+  }
+}
